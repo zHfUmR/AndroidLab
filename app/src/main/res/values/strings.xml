@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">AndroidLab</string>
+    <string name="open_sec_button">Open SecondActivity</string>
+    <string name="sec_text">SecondActivity</string>
+    <string name="third_text">ThirdActivity</string>
+    <string name="back_main_button">Back MainActivity</string>
+    <string name="open_sec_again">再次打开 SecondActivity</string>
+    <string name="open_third">Open ThirdActivity</string>
+    <string name="Back">Back</string>
+</resources>
