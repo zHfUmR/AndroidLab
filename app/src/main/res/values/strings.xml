@@ -24,4 +24,5 @@
     <string name="navigation_detail_title">Navigation 详情</string>
     <string name="navigation_detail_intro">这个页面由 NavController 打开，返回由它的返回栈管理。</string>
     <string name="back_previous">返回上一页</string>
+    <string name="add_demo_entry">＋ 添加演示条目（DiffUtil 插入动画）</string>
 </resources>
