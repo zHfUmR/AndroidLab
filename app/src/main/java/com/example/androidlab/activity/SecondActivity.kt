@@ -1,4 +1,4 @@
-package com.example.androidlab
+package com.example.androidlab.activity
 
 import android.content.Intent
 import android.os.Bundle
@@ -8,6 +8,7 @@ import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
 import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
+import com.example.androidlab.R
 
 //几个重要概念：
 //1. 启动 Activity：通常相当于向栈顶压入一个新的页面。
@@ -53,7 +54,7 @@ import androidx.core.view.WindowInsetsCompat
 //- finish()：结束当前 Activity。
 
 class SecondActivity : AppCompatActivity() {
-    private val tag = "ActivityLifecycle"
+    private val tag = "LabLifecycle"
 
     private lateinit var btnBack: Button
     private lateinit var btnOpenSecAgain: Button
@@ -77,7 +78,7 @@ class SecondActivity : AppCompatActivity() {
 
     // 打开 AndroidManifest.xml，找到 SecondActivity：
     // <activity
-    //    android:name=".SecondActivity"
+    //    android:name=".activity.SecondActivity"
     //    android:launchMode="singleTop" />
     // singleTop 会复用栈顶的 B1，而不是创建 B2,
     // 当 singleTop 复用栈顶实例时，会调用 onNewIntent()，而不是重新调用 onCreate()。
@@ -114,7 +115,7 @@ class SecondActivity : AppCompatActivity() {
 
     private fun initListener() {
         btnBack.setOnClickListener {
-            Log.d(tag, "点击返回MainActivity")
+            Log.d(tag, "点击返回上一页")
             finish()
         }
         btnOpenSecAgain.setOnClickListener {

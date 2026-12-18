@@ -14,23 +14,34 @@
         <activity
             android:name=".MainActivity"
             android:exported="true"
-            android:windowSoftInputMode="adjustResize">
+            android:windowSoftInputMode="adjustResize" >
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
-
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
+
         <activity
-            android:name=".SecondActivity"
+            android:name=".activity.FirstActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".activity.FragmentLabActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".activity.SecondActivity"
             android:exported="false"
             android:launchMode="singleTop"
             android:windowSoftInputMode="adjustResize" />
-        <!--            singleTask 最核心的行为：复用栈中已有的 Activity，同时清除它上面的 Activity-->
-        <!--        standard	创建新实例	创建新实例
+        <!-- singleTask 最核心的行为：复用栈中已有的 Activity，同时清除它上面的 Activity -->
+        <!--
+        standard	创建新实例	创建新实例
         singleTop	复用栈顶	创建新实例
-        singleTask	复用	复用，并清除其上方页面-->
-        <!--        问题：singleTop 和 singleTask 有什么区别？
+        singleTask	复用	复用，并清除其上方页面
+        -->
+        <!--
+        问题：singleTop 和 singleTask 有什么区别？
 
         可以这样回答：
 
@@ -38,9 +49,10 @@
 
         singleTask 会查找目标 Activity 是否已经存在于对应 Task 中。如果存在，就复用该实例，并清除它上面的 Activity；如果不存在，则创建新实例。
 
-        注意：实际行为还会受到 Task、taskAffinity、Intent Flags 等配置影响。-->
+        注意：实际行为还会受到 Task、taskAffinity、Intent Flags 等配置影响。
+        -->
         <activity
-            android:name=".ThirdActivity"
+            android:name=".activity.ThirdActivity"
             android:exported="false"
             android:windowSoftInputMode="adjustResize" />
     </application>

@@ -1,71 +1,38 @@
 package com.example.androidlab
 
-import android.content.Intent
 import android.os.Bundle
 import android.util.Log
-import android.widget.Button
 import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
 import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
+import androidx.core.view.isVisible
+import androidx.navigation.fragment.NavHostFragment
+import androidx.navigation.ui.setupWithNavController
+import com.google.android.material.bottomnavigation.BottomNavigationView
 
 class MainActivity : AppCompatActivity() {
-    private val tag = "ActivityLifecycle"
+    private val tag = "LabLifecycle"
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-        //让 App 内容可以延伸到屏幕顶部状态栏和底部导航栏区域
         enableEdgeToEdge()
         setContentView(R.layout.activity_main)
-        findViewById<Button>(R.id.btnOpenSecond).setOnClickListener {
-            // - Activity：页面及其对应的控制器实例。
-            //- Intent：告诉 Android 系统，你想执行什么操作，例如打开哪个 Activity、传递什么数据。
-            val intent = Intent(this, SecondActivity::class.java)
-            intent.putExtra("userName","Tom")
-            startActivity(intent)
+
+        val navHost = supportFragmentManager.findFragmentById(R.id.nav_host_fragment) as NavHostFragment
+        val bottomNav = findViewById<BottomNavigationView>(R.id.bottom_nav)
+
+        bottomNav.setupWithNavController(navHost.navController)
+        navHost.navController.addOnDestinationChangedListener { _, destination, _ ->
+            // 进入 Navigation 详情页时隐藏底部栏，返回后恢复。
+            bottomNav.isVisible = destination.id != R.id.nav_detail
         }
-        //设置一个窗口边距监听器。
-        //
-        //两个参数：
-        //参数	含义
-        //v	当前监听的 View
-        //insets	系统窗口提供的边距信息
+
         ViewCompat.setOnApplyWindowInsetsListener(findViewById(R.id.main)) { v, insets ->
-            //获取系统栏的 Insets
             val systemBars = insets.getInsets(WindowInsetsCompat.Type.systemBars())
             v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom)
             insets
         }
         Log.d(tag, "MainActivity -> onCreate")
-    }
-
-    override fun onStart(){
-        super.onStart()
-        Log.d(tag,"MainActivity -> onStart")
-    }
-
-    override fun onResume() {
-        super.onResume()
-        Log.d(tag, "MainActivity -> onResume")
-    }
-
-    override fun onPause(){
-        super.onPause()
-        Log.d(tag,"MainActivity -> onPause")
-    }
-
-    override fun onStop() {
-        super.onStop()
-        Log.d(tag, "MainActivity -> onStop")
-    }
-
-    override fun onDestroy() {
-        super.onDestroy()
-        Log.d(tag, "MainActivity -> onDestroy")
-    }
-
-    override fun onRestart() {
-        super.onRestart()
-        Log.d(tag, "MainActivity -> onRestart")
     }
 }

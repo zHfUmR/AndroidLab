@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?><!--<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"-->
+
+<!--    android:layout_width="match_parent"-->
+<!--    android:layout_height="match_parent">-->
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/tab_basics"
+        android:textSize="24sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:text="@string/basics_intro" />
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvLabEntries"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:clipToPadding="false"
+        android:paddingBottom="24dp" />
+
+    <!--        <Button-->
+    <!--            android:id="@+id/btnOpenFirst"-->
+    <!--            android:layout_width="wrap_content"-->
+    <!--            android:layout_height="wrap_content"-->
+    <!--            android:layout_marginTop="24dp"-->
+    <!--            android:text="@string/open_first_activity" />-->
+
+    <!--        <Button-->
+    <!--            android:id="@+id/btnOpenFragmentLab"-->
+    <!--            android:layout_width="wrap_content"-->
+    <!--            android:layout_height="wrap_content"-->
+    <!--            android:layout_marginTop="12dp"-->
+    <!--            android:text="@string/open_fragment_lab" />-->
+
+    <!--        <Button-->
+    <!--            android:id="@+id/btnOpenNavDetail"-->
+    <!--            android:layout_width="wrap_content"-->
+    <!--            android:layout_height="wrap_content"-->
+    <!--            android:layout_marginTop="12dp"-->
+    <!--            android:text="@string/open_basics_detail" />-->
+</LinearLayout><!--</ScrollView>-->

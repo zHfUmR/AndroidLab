@@ -3,8 +3,25 @@
     <string name="open_sec_button">Open SecondActivity</string>
     <string name="sec_text">SecondActivity</string>
     <string name="third_text">ThirdActivity</string>
-    <string name="back_main_button">Back MainActivity</string>
+    <string name="back_main_button">返回上一页</string>
     <string name="open_sec_again">再次打开 SecondActivity</string>
     <string name="open_third">Open ThirdActivity</string>
     <string name="Back">Back</string>
+
+    <string name="tab_basics">安卓基础</string>
+    <string name="tab_ui">UI</string>
+    <string name="tab_system">系统功能</string>
+    <string name="tab_network">网络数据</string>
+    <string name="basics_intro">这里放置 Activity、Fragment、Intent 和生命周期等基础实验的入口。</string>
+    <string name="open_first_activity">Activity 生命周期实验</string>
+    <string name="open_fragment_lab">FragmentManager 基础实验</string>
+    <string name="open_basics_detail">Navigation 详情实验</string>
+    <string name="home_title">HomeFragment</string>
+    <string name="home_intro">这个页面由 FragmentManager 管理，不是 Navigation 的 Tab 页面。</string>
+    <string name="open_detail_fragment">打开 DetailFragment（FragmentManager）</string>
+    <string name="open_second_from_fragment">打开 SecondActivity（Fragment → Activity）</string>
+    <string name="detail_title">DetailFragment</string>
+    <string name="navigation_detail_title">Navigation 详情</string>
+    <string name="navigation_detail_intro">这个页面由 NavController 打开，返回由它的返回栈管理。</string>
+    <string name="back_previous">返回上一页</string>
 </resources>

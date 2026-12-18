@@ -1,4 +1,4 @@
-package com.example.androidlab
+package com.example.androidlab.activity
 
 import android.content.Intent
 import android.os.Bundle
@@ -8,10 +8,11 @@ import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
 import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
+import com.example.androidlab.R
 
 class ThirdActivity : AppCompatActivity() {
 
-    private val tag = "ActivityLifecycle"
+    private val tag = "LabLifecycle"
     private lateinit var backBtn: Button
     private lateinit var openSecondBtn: Button
 

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/nav_basics">
+
+    <fragment
+        android:id="@+id/nav_basics"
+        android:name="com.example.androidlab.ui.BasicsFragment"
+        android:label="@string/tab_basics"
+        tools:layout="@layout/fragment_basics">
+
+        <action
+            android:id="@+id/action_nav_basics_to_nav_detail"
+            app:destination="@id/nav_detail" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/nav_ui"
+        android:name="com.example.androidlab.ui.UiFragment"
+        android:label="@string/tab_ui"
+        tools:layout="@layout/fragment_ui" />
+
+    <fragment
+        android:id="@+id/nav_system"
+        android:name="com.example.androidlab.ui.SystemFragment"
+        android:label="@string/tab_system"
+        tools:layout="@layout/fragment_system" />
+
+    <fragment
+        android:id="@+id/nav_network"
+        android:name="com.example.androidlab.ui.NetworkFragment"
+        android:label="@string/tab_network"
+        tools:layout="@layout/fragment_network" />
+
+    <fragment
+        android:id="@+id/nav_detail"
+        android:name="com.example.androidlab.ui.BasicsDetailFragment"
+        android:label="@string/navigation_detail_title"
+        tools:layout="@layout/fragment_basics_detail" />
+</navigation>

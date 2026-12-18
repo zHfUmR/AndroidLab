@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/nav_basics"
+        android:icon="@drawable/ic_basics"
+        android:title="@string/tab_basics" />
+
+    <item
+        android:id="@+id/nav_ui"
+        android:icon="@drawable/ic_ui"
+        android:title="@string/tab_ui" />
+
+    <item
+        android:id="@+id/nav_system"
+        android:icon="@drawable/ic_system"
+        android:title="@string/tab_system" />
+
+    <item
+        android:id="@+id/nav_network"
+        android:icon="@drawable/ic_network"
+        android:title="@string/tab_network" />
+</menu>
